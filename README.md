@@ -53,10 +53,10 @@
 </picture></a></td><td width="19%"><a href="https://www.linkedin.com/in/ashish-sunil-159503364/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkLinkedIn-dark.svg">
   <img src="profile/cards/linkLinkedIn-light.svg" alt="LinkedIn (ashish-sunil)" width="100%" />
-</picture></a></td><td width="19%"><picture>
+</picture></a></td><td width="19%"><a href="https://discord.com/users/1098483466926030869"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkDiscord-dark.svg">
   <img src="profile/cards/linkDiscord-light.svg" alt="Discord (lunar_.ash)" width="100%" />
-</picture></td><td width="19%"><a href="https://haruki-portfolio-five.vercel.app/"><picture>
+</picture></a></td><td width="19%"><a href="https://haruki-portfolio-five.vercel.app/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkPortfolio-dark.svg">
   <img src="profile/cards/linkPortfolio-light.svg" alt="Portfolio (vercel.app)" width="100%" />
 </picture></a></td><td width="19%"><a href="mailto:ashishsunil4160@gmail.com"><picture>
