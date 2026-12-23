@@ -1,0 +1,191 @@
+{
+  "githubUsername": "haruki-4160",
+  "displayName": "HARUKI",
+  "fullName": "Ashish Sunil",
+  "degree": "B.Tech CSE — Cyber Security",
+  "roleLines": [
+    "Python & TypeScript developer building security tools,",
+    "Discord AI systems & interactive web experiences."
+  ],
+  "status": "OPEN FOR COLLABORATION",
+  "focusChips": [
+    "APPSEC",
+    "AI SYSTEMS",
+    "DISCORD BOTS",
+    "WEB TOOLS"
+  ],
+  "photo": "assets/haruki.jpg",
+  "avatar": {
+    "grid": 46,
+    "circle": true,
+    "grayscale": true,
+    "contrast": 1.15
+  },
+  "font": "assets/JetBrainsMono-Regular.ttf",
+  "about": [
+    {
+      "message": "Ashish Sunil (Haruki) — B.Tech CSE, Cyber Security",
+      "meta": "education · profile"
+    },
+    {
+      "message": "Exploring AppSec, auth hardening, threat modeling & networks",
+      "meta": "focus · cybersecurity"
+    },
+    {
+      "message": "Built Celeste / Celune Discord bots, AI tutors & automation",
+      "meta": "builds · discord & ai"
+    },
+    {
+      "message": "Shipping security utilities & modern web tools with clean code",
+      "meta": "builds · web & tools"
+    }
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "Linux",
+    "Git",
+    "GitHub",
+    "Discord.py",
+    "Vercel",
+    "VS Code",
+    "Shell"
+  ],
+  "projects": [
+    {
+      "name": "Celeste Tutor AI",
+      "url": "https://github.com/haruki-4160/Celeste-Tutor-Ai",
+      "description": "AI-assisted tutoring system built with TypeScript and modern AI API integrations.",
+      "language": "TypeScript",
+      "tags": [
+        "AI Assistant",
+        "TypeScript",
+        "Automation"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://haruki-portfolio-five.vercel.app/",
+      "description": "Personal web portfolio showcasing projects, UI architecture, and interactive tools.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Vercel",
+        "Web"
+      ]
+    },
+    {
+      "name": "PassChecker",
+      "url": "https://github.com/haruki-4160/passchecker",
+      "description": "Browser-based password and credential validation utility for defensive security.",
+      "language": "JavaScript",
+      "tags": [
+        "Security",
+        "Validation",
+        "HTML/CSS"
+      ]
+    },
+    {
+      "name": "Lottery Checker",
+      "url": "https://github.com/haruki-4160/Lottery-Checker",
+      "description": "Responsive web utility powered by TypeScript and external Web API integration.",
+      "language": "TypeScript",
+      "tags": [
+        "Web Utility",
+        "TypeScript",
+        "Web API"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "key": "linkGitHub",
+      "label": "GitHub",
+      "sublabel": "@haruki-4160",
+      "url": "https://github.com/haruki-4160",
+      "icon": "github"
+    },
+    {
+      "key": "linkLinkedIn",
+      "label": "LinkedIn",
+      "sublabel": "ashish-sunil",
+      "url": "https://www.linkedin.com/in/ashish-sunil-159503364/",
+      "icon": "linkedin"
+    },
+    {
+      "key": "linkDiscord",
+      "label": "Discord",
+      "sublabel": "lunar_.ash",
+      "url": "",
+      "icon": "discord"
+    },
+    {
+      "key": "linkPortfolio",
+      "label": "Portfolio",
+      "sublabel": "vercel.app",
+      "url": "https://haruki-portfolio-five.vercel.app/",
+      "icon": "vercel"
+    },
+    {
+      "key": "linkEmail",
+      "label": "Email",
+      "sublabel": "gmail.com",
+      "url": "mailto:ashishsunil4160@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "footer": {
+    "left": "$ git push origin main",
+    "right": "Everything up-to-date · © 2026 Ashish Sunil"
+  },
+  "sampleData": {
+    "stats": {
+      "commits": 148,
+      "pullRequests": 14,
+      "issues": 9,
+      "stars": 28,
+      "repos": 12
+    },
+    "languages": [
+      {
+        "name": "Python",
+        "percent": 36,
+        "color": "#9B87F5"
+      },
+      {
+        "name": "TypeScript",
+        "percent": 28,
+        "color": "#C4B5FD"
+      },
+      {
+        "name": "JavaScript",
+        "percent": 20,
+        "color": "#94A3B8"
+      },
+      {
+        "name": "HTML",
+        "percent": 10,
+        "color": "#CBD5E1"
+      },
+      {
+        "name": "CSS",
+        "percent": 6,
+        "color": "#64748B"
+      }
+    ],
+    "streak": {
+      "total": 164,
+      "current": 6,
+      "longest": 21,
+      "longestStart": "Sample range",
+      "longestEnd": "Live via Actions"
+    }
+  }
+}

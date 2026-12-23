@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HARUKI (Ashish Sunil) — GitHub Profile Preview</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#EAE9F0;color:#1B1B24;font:14px system-ui,-apple-system,sans-serif;transition:background .2s,color .2s}
+    .bar{position:sticky;top:0;z-index:10;background:#F7F7FA;padding:12px 20px;border-bottom:1px solid #D6D4E3;display:flex;justify-content:space-between;align-items:center}
+    .bar button{padding:7px 14px;border:1px solid #D4CCF0;background:#ECE9F8;color:#4D369E;border-radius:8px;cursor:pointer;font-weight:600}
+    .bar button.active{background:#7C5CD6;color:#fff;border-color:#7C5CD6}
+    .wrap{max-width:1280px;margin:24px auto;padding:0 16px}
+    .sheet{background:#FFFFFF;border:1px solid #D6D4E3;border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px}
+    .sheet img{display:block;width:100%;height:auto}
+    .pair,.projects,.links{display:flex;justify-content:space-between;gap:2%;width:100%}
+    .pair img,.projects .project{width:49%}
+    .projects{flex-wrap:wrap;row-gap:14px}
+    .links{gap:1.5%}
+    .links > *{flex:1;min-width:0}
+    .dark body{background:#09090D;color:#F1F2F6}
+    .dark .bar{background:#111116;color:#F1F2F6;border-color:#2E2D3D}
+    .dark .bar button{background:#1E1B2E;color:#D2C4FA;border-color:#352F52}
+    .dark .bar button.active{background:#8B6CE8;color:#fff;border-color:#8B6CE8}
+    .dark .sheet{background:#0D0D12;border-color:#2E2D3D}
+    @media(max-width:760px){
+      .sheet{padding:12px}
+      .pair,.projects,.links{flex-wrap:wrap}
+      .pair img,.projects .project{width:100%}
+      .links > *{flex:1 1 45%}
+    }
+  </style>
+</head>
+<body>
+  <header class="bar">
+    <strong>HARUKI / @haruki-4160 · Lavender &amp; Silver Preview</strong>
+    <div>
+      <button data-theme="light">Light</button>
+      <button data-theme="dark" class="active">Dark</button>
+    </div>
+  </header>
+  <div class="wrap">
+    <main class="sheet">
+      <img data-card="header" class="" src="profile/cards/header-dark.svg" alt="HARUKI header">
+      <img data-card="about" class="" src="profile/cards/about-dark.svg" alt="About git log">
+      <img data-card="stack" class="" src="profile/cards/stack-dark.svg" alt="Technology stack">
+      <div class="pair">
+        <img data-card="stats" class="" src="profile/cards/stats-dark.svg" alt="GitHub statistics">
+        <img data-card="languages" class="" src="profile/cards/languages-dark.svg" alt="Language distribution">
+      </div>
+      <img data-card="streak" class="" src="profile/cards/streak-dark.svg" alt="Contribution calendar and streak">
+      <img data-card="projectsHeading" class="" src="profile/cards/projectsHeading-dark.svg" alt="Selected projects heading">
+      <div class="projects"><a class="project" href="https://github.com/haruki-4160/Celeste-Tutor-Ai"><img data-card="project1" class="" src="profile/cards/project1-dark.svg" alt="Celeste Tutor AI"></a><a class="project" href="https://haruki-portfolio-five.vercel.app/"><img data-card="project2" class="" src="profile/cards/project2-dark.svg" alt="Portfolio"></a><a class="project" href="https://github.com/haruki-4160/passchecker"><img data-card="project3" class="" src="profile/cards/project3-dark.svg" alt="PassChecker"></a><a class="project" href="https://github.com/haruki-4160/Lottery-Checker"><img data-card="project4" class="" src="profile/cards/project4-dark.svg" alt="Lottery Checker"></a></div>
+      <div class="links"><a href="https://github.com/haruki-4160"><img data-card="linkGitHub" class="" src="profile/cards/linkGitHub-dark.svg" alt="GitHub"></a><a href="https://www.linkedin.com/in/ashish-sunil-159503364/"><img data-card="linkLinkedIn" class="" src="profile/cards/linkLinkedIn-dark.svg" alt="LinkedIn"></a><div><img data-card="linkDiscord" class="" src="profile/cards/linkDiscord-dark.svg" alt="Discord"></div><a href="https://haruki-portfolio-five.vercel.app/"><img data-card="linkPortfolio" class="" src="profile/cards/linkPortfolio-dark.svg" alt="Portfolio"></a><a href="mailto:ashishsunil4160@gmail.com"><img data-card="linkEmail" class="" src="profile/cards/linkEmail-dark.svg" alt="Email"></a></div>
+      <img data-card="footer" class="" src="profile/cards/footer-dark.svg" alt="Git push origin main footer">
+    </main>
+  </div>
+  <script>
+    const buttons = document.querySelectorAll('[data-theme]');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      const t = btn.dataset.theme;
+      document.documentElement.classList.toggle('dark', t === 'dark');
+      buttons.forEach(b => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('img[data-card]').forEach(img => {
+        img.src = 'profile/cards/' + img.dataset.card + '-' + t + '.svg';
+      });
+    }));
+  </script>
+</body>
+</html>
