@@ -19,25 +19,39 @@
     "grid": 46,
     "circle": true,
     "grayscale": true,
-    "contrast": 1.15
+    "duotone": true,
+    "contrast": 1.18
   },
   "font": "assets/JetBrainsMono-Regular.ttf",
-  "about": [
+  "dossier": [
+    { "key": "handle", "value": "haruki-4160" },
+    { "key": "name", "value": "Ashish Sunil (Haruki)" },
+    { "key": "degree", "value": "B.Tech CSE — Cyber Security" },
+    { "key": "focus", "value": "AppSec · Auth · Threat Modeling" },
+    { "key": "primary", "value": "Python · TypeScript · JavaScript" },
+    { "key": "bots", "value": "Celeste / Celune (Discord.py)" },
+    { "key": "status", "value": "open_for_collaboration", "accent": true }
+  ],
+  "pillars": [
     {
-      "message": "Ashish Sunil (Haruki) — B.Tech CSE, Cyber Security",
-      "meta": "education · profile"
+      "code": "01",
+      "title": "AppSec & Security",
+      "desc": "Credential validation, auth flows, network fundamentals & hardening."
     },
     {
-      "message": "Exploring AppSec, auth hardening, threat modeling & networks",
-      "meta": "focus · cybersecurity"
+      "code": "02",
+      "title": "Discord & AI Systems",
+      "desc": "AI-assisted tutors, moderation bots & community automations."
     },
     {
-      "message": "Built Celeste / Celune Discord bots, AI tutors & automation",
-      "meta": "builds · discord & ai"
+      "code": "03",
+      "title": "Web Experiences",
+      "desc": "Modern web apps, portfolios & responsive utility tools."
     },
     {
-      "message": "Shipping security utilities & modern web tools with clean code",
-      "meta": "builds · web & tools"
+      "code": "04",
+      "title": "AI-Assisted Eng",
+      "desc": "Rapid prototyping, stress-testing & debugging clean, verified code."
     }
   ],
   "stack": [
@@ -104,6 +118,19 @@
       ]
     }
   ],
+  "spotlight": {
+    "name": "Celeste / Celune",
+    "badge": "COMMUNITY BOTS",
+    "description": "High-reliability Discord systems featuring AI-assisted tutors, moderation tooling, audio streaming, and automated community workflows.",
+    "language": "Python",
+    "tags": [
+      "Discord.py",
+      "AI Tutors",
+      "Moderation",
+      "Automation"
+    ],
+    "url": ""
+  },
   "links": [
     {
       "key": "linkGitHub",
@@ -142,8 +169,8 @@
     }
   ],
   "footer": {
-    "left": "$ git push origin main",
-    "right": "Everything up-to-date · © 2026 Ashish Sunil"
+    "left": "$ whoami  →  haruki · btech-cse-cybersec",
+    "right": "© 2026 Ashish Sunil  •  open to collaboration"
   },
   "sampleData": {
     "stats": {

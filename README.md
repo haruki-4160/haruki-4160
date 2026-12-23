@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-  <img src="profile/cards/about-light.svg" alt="About Ashish Sunil (Haruki) presented as a git log graph" width="100%" />
+  <img src="profile/cards/about-light.svg" alt="Profile dossier (profile.yml) and core focus pillars" width="100%" />
 </picture>
 
 <picture>
@@ -30,7 +30,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projectsHeading-dark.svg">
-  <img src="profile/cards/projectsHeading-light.svg" alt="Selected projects heading" width="100%" />
+  <img src="profile/cards/projectsHeading-light.svg" alt="Selected work heading" width="100%" />
 </picture>
 
 <table><tr><td width="49%"><a href="https://github.com/haruki-4160/Celeste-Tutor-Ai"><picture>
@@ -46,6 +46,11 @@
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project4-dark.svg">
   <img src="profile/cards/project4-light.svg" alt="Lottery Checker: Responsive web utility powered by TypeScript and external Web API integration." width="100%" />
 </picture></a></td></tr></table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/spotlight-dark.svg">
+  <img src="profile/cards/spotlight-light.svg" alt="Celeste / Celune: High-reliability Discord systems featuring AI-assisted tutors, moderation tooling, audio streaming, and automated community workflows." width="100%" />
+</picture>
 
 <table><tr><td width="19%"><a href="https://github.com/haruki-4160"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/linkGitHub-dark.svg">
@@ -66,5 +71,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
-  <img src="profile/cards/footer-light.svg" alt="Git push complete — everything up-to-date" width="100%" />
+  <img src="profile/cards/footer-light.svg" alt="$ whoami  →  haruki · btech-cse-cybersec — © 2026 Ashish Sunil  •  open to collaboration" width="100%" />
 </picture>
