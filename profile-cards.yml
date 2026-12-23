@@ -1,0 +1,55 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile-cards.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm install
+      - name: Fetch GitHub profile data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run fetch
+      - name: Fetch JetBrains Mono font
+        run: |
+          mkdir -p profile/assets
+          curl -fsSL https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/fonts/ttf/JetBrainsMono-Regular.ttf -o profile/assets/JetBrainsMono-Regular.ttf
+      - name: Render profile cards
+        run: npm run render
+      - name: Commit generated profile when changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md preview.html package-lock.json profile/cards/
+          if git diff --cached --quiet; then
+            echo "No profile changes to commit."
+          else
+            git commit -m "chore: refresh animated profile cards"
+            git push
+          fi
