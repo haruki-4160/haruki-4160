@@ -28,7 +28,7 @@ const query = `query($login:String!) {
         stargazerCount
         forkCount
         primaryLanguage { name color }
-        languages(first:10, orderBy:SIZE) {
+        languages(first:10, orderBy:{field:SIZE, direction:DESC}) {
           edges { size node { name color } }
         }
         defaultBranchRef {
@@ -52,8 +52,8 @@ const query = `query($login:String!) {
         }
       }
     }
-    pullRequests(first:100, states:[OPEN, CLOSED, MERGED], orderBy:{field:UPDATED_AT, direction:DESC}) { totalCount }
-    issues(first:100, states:[OPEN, CLOSED], orderBy:{field:UPDATED_AT, direction:DESC}) { totalCount }
+    pullRequests(states:[OPEN, CLOSED, MERGED]) { totalCount }
+    issues(states:[OPEN, CLOSED]) { totalCount }
   }
 }`;
 
